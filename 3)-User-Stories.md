@@ -134,3 +134,55 @@
 # 2) Songs
 
 ## Add Songs
+
+# 3) Collections
+
+## Get Collections
+
+-   As a registered user, I want to be able to access my collections when I go to "My Hikes" page...
+
+    -   so ...
+
+-   Acceptance Criteria:
+    -   [ ] on the "My Hikes" page, the left side bar shows my collections, starting from the default:
+        ```
+        Collections [Edit]
+        All (5)
+        Want to hike (0)
+        Planneed hikes (upcoming hikes) (0)
+        Hiked (0)
+        My custom hikes (0)
+        [Button] to add collections
+        ```
+    -   [ ] On the center of the screen, it shows my completed hikes collection.
+    -   [ ] When the user clicks on a collection name on the left menu, it will take them to that collection's page.
+    -   [ ] I can save the same hike in multiple collections.
+
+## Create Collections
+
+-   Acceptance Criteria:
+    -   [ ] When I click on the "Add Collection" button, a small div saying "Add a collection [input field] [Add button]" shows up without needing to refresh the page.
+    -   [ ] I can type in less than 255 characters for the collection name.
+    -   [ ] After I successfully created a collection, the "My collections" updates without needing to refresh page.
+    -   [ ] If I submit a duplicate name, a message displays under the input field saying "Collection name already exists."
+
+## Update Collections
+
+-   Acceptance Criteria:
+    -   [ ] There will be an edit link for all collections inside the My Hikes (Collection View) page in the left menu.
+    -   [ ] After I clicked on the "Edit" link, I'll been taken to a page showing all my collections.
+    -   [ ] On the Edit Collections page, there will be a delete button and "Rename" button.
+    -   [ ] If I click on the "Rename" button, there is an input field pre-populated with the collection name. "Rename" Button is changed to "Update", and a "Cancel" button appears. The delete button is still there.
+    -   [ ] If I enter an empty string, a string longer than 255 characters, or a duplicate name I get an alert message.
+    -   [ ] After I pressed the "Update" button, the collection name is updated without needing to refresh page. The "Update" and "Cancel" buttons are replaced with the "Rename" button again.
+
+## Delete Collections
+
+-   Acceptance Criteria:
+    -   [ ] when I am in the "Edit Collections" page, I can click the delete button to the right of the collection I want to delete.
+    -   [ ] Upon clicking the delete button, a pop-up will let the user know how many hikes are in that collection.
+    -   [ ] There will be a "Delete" and "Cancel" button.
+    -   [ ] Upon clicking outside the pop-up form, or clicking the "Cancel" button, the form will close, and the hike will not be deleted.
+    -   [ ] Upon clicking the "Delete" button, the form will close, and the collection is deleted without refreshing the page.
+    -   [ ] Updated list of remaining collections is displayed to the user.
+
