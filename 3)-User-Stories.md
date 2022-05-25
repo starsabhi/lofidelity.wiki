@@ -199,16 +199,16 @@
     -   [ ] After clicking the "Cancel" button, or outside of the pop-up form, the form closes, and the review is still in place.
     -   [ ] After clicking the "Delete" button, the form closes, and the review deleted from the page without refreshing.
 
-## Music Player
+4. Music Player
 
-    - As a user, I want to be able to select a song and have it play in the provided song player...
-        - so that I can listen to a song on a album
+-   As a user, I want to be able to select a song and have it play in the provided song player...
+    -   so that I can listen to a song on a album
     
-    - As a user, if I select another song while a song is currently playing in the song player, I want the old song to stop, and the new song to begin playing.
-        - so that I can easily switch between songs I want to listen to
+-   As a user, if I select another song while a song is currently playing in the song player, I want the old song to stop, and the new song to begin playing.
+    -   so that I can easily switch between songs I want to listen to
 
-    - Acceptance Criteria:
-        - [ ] The song player should be at the top of the album page.
-        - [ ] The song player should display the name of the song as well as basic information about the song.
-        - [ ] If no song is playing, the player should still be visible, just empty.
+-   Acceptance Criteria:
+    -   [ ] The song player should be at the top of the album page.
+    -   [ ] The song player should display the name of the song as well as basic information about the song.
+    -   [ ] If no song is playing, the player should still be visible, just empty.
 
