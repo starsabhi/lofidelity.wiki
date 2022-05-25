@@ -199,7 +199,7 @@
     -   [ ] After clicking the "Cancel" button, or outside of the pop-up form, the form closes, and the review is still in place.
     -   [ ] After clicking the "Delete" button, the form closes, and the review deleted from the page without refreshing.
 
-4. Music Player
+# 4. Music Player
 
 -   As a user, I want to be able to select a song and have it play in the provided song player...
     -   so that I can listen to a song on a album
