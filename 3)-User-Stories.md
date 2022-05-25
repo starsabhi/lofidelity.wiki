@@ -199,6 +199,27 @@
     -   [ ] After clicking the "Cancel" button, or outside of the pop-up form, the form closes, and the review is still in place.
     -   [ ] After clicking the "Delete" button, the form closes, and the review deleted from the page without refreshing.
 
+# 3) Artist Page
+
+## Read Artist Profile
+
+-   As a user (logged in or logged out) I can navigate to an artists page to view their profile and discography. 
+-   From an artist page, I can select an album to view its details and play songs.
+
+-   Acceptance Criteria:
+    -   An artist's profile details are displayed on their artist page, and on albums by that artist.
+        -   [ ] There is an artist name, location, image and optional bio displayed as a sidebar that shows on artist and associated album pages
+
+## Create/Update Artist Page
+
+-   As a logged in artist I can add and change my artist details to curate my digital brand/image.
+
+-   Acceptance Criteria:
+    -   [ ] When signing up as an artist, I must provide required information to a form/modal (Artist name, location, image)
+    -   [ ] As a logged in artist, I can click an 'edit profile' button
+    -   [ ] The 'edit profile' button will display a form/modal where I can update profile details (name, location, image, bio)
+
+
 # 4. Music Player
 
 -   As a user, I want to be able to select a song and have it play in the provided song player...
