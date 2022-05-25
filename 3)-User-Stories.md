@@ -135,54 +135,67 @@
 
 ## Add Songs
 
-# 3) Collections
+# 3) Reviews
 
-## Get Collections
+## Read Reviews
 
--   As a registered user, I want to be able to access my collections when I go to "My Hikes" page...
+-   As a user (logged in or logged out) on a hike page I can see all of the reviews (both verbal content and a rating) for a specific hike...
 
-    -   so ...
-
--   Acceptance Criteria:
-    -   [ ] on the "My Hikes" page, the left side bar shows my collections, starting from the default:
-        ```
-        Collections [Edit]
-        All (5)
-        Want to hike (0)
-        Planneed hikes (upcoming hikes) (0)
-        Hiked (0)
-        My custom hikes (0)
-        [Button] to add collections
-        ```
-    -   [ ] On the center of the screen, it shows my completed hikes collection.
-    -   [ ] When the user clicks on a collection name on the left menu, it will take them to that collection's page.
-    -   [ ] I can save the same hike in multiple collections.
-
-## Create Collections
+    -   so I can make informed decision whether I want to take a specific hike
 
 -   Acceptance Criteria:
-    -   [ ] When I click on the "Add Collection" button, a small div saying "Add a collection [input field] [Add button]" shows up without needing to refresh the page.
-    -   [ ] I can type in less than 255 characters for the collection name.
-    -   [ ] After I successfully created a collection, the "My collections" updates without needing to refresh page.
-    -   [ ] If I submit a duplicate name, a message displays under the input field saying "Collection name already exists."
+    -   On a specific hike's profile page, under the hike's main descriptive information:
+        -   [ ] There is a visual and numerical representation of the average rating for the hike
+        -   [ ] Under that, there is a list of reviews, if any exist
+        -   [ ] Each review consists of an individual user's rating (1-5) and optional comment text and the date hiked.
+        -   [ ] The reviews are listed in order from most recently created.
+        -   [ ] The list of reviews, if any, should be easy to read and tell apart from one another, listing a maximum of ten reviews per page.
 
-## Update Collections
+## Create Reviews
 
--   Acceptance Criteria:
-    -   [ ] There will be an edit link for all collections inside the My Hikes (Collection View) page in the left menu.
-    -   [ ] After I clicked on the "Edit" link, I'll been taken to a page showing all my collections.
-    -   [ ] On the Edit Collections page, there will be a delete button and "Rename" button.
-    -   [ ] If I click on the "Rename" button, there is an input field pre-populated with the collection name. "Rename" Button is changed to "Update", and a "Cancel" button appears. The delete button is still there.
-    -   [ ] If I enter an empty string, a string longer than 255 characters, or a duplicate name I get an alert message.
-    -   [ ] After I pressed the "Update" button, the collection name is updated without needing to refresh page. The "Update" and "Cancel" buttons are replaced with the "Rename" button again.
+-   As a logged in user I can evaluate a chosen hike using rating and I can leave a review for this hike...
+    -   so that I can contribute to the site and share my hike knowledge with other users
+-   As a logged in user I can rate the hike with only numerical rating without leaving a text review...
 
-## Delete Collections
+    -   because sometimes I'm exhausted after a good hike so I can't type a lot
 
 -   Acceptance Criteria:
-    -   [ ] when I am in the "Edit Collections" page, I can click the delete button to the right of the collection I want to delete.
-    -   [ ] Upon clicking the delete button, a pop-up will let the user know how many hikes are in that collection.
-    -   [ ] There will be a "Delete" and "Cancel" button.
-    -   [ ] Upon clicking outside the pop-up form, or clicking the "Cancel" button, the form will close, and the hike will not be deleted.
-    -   [ ] Upon clicking the "Delete" button, the form will close, and the collection is deleted without refreshing the page.
-    -   [ ] Updated list of remaining collections is displayed to the user.
+    -   [ ] On a specific hike page, there should be a button located before all Reviews that says 'Write a Review'
+    -   [ ] When I click this button, a form pops up for creating a new review.
+    -   [ ] In the form:
+        -   [ ] There should be a star selector to assign the users rating for that trail. The user must select a rating of 1-5.
+        -   [ ] There should be a textarea field for optional comment to append to the review.
+        -   [ ] There should be a "Cancel" button to close out the Write Review form.
+        -   [ ] The user should be able to click outside of the form to close the form, without submitting any inputted data.
+        -   [ ] The form should clearly indicate what information is necessary.
+        -   [ ] If the form is submitted with invalid data, the form should be rendered again with any error messages displayed and fields pre-populated with any data that was submitted.
+        -   [ ] If the form is submitted with valid data, the form disappears, and the hike page now shows the user's rating/review added, without refreshing the page.
+
+## Update Reviews
+
+-   As a logged in user, I can edit my reviews I made...
+
+    -   so that I can make changes to my reviews as desired
+
+-   Acceptance Criteria:
+    -   [ ] There should be a button under all reviews I created to edit that review
+    -   [ ] Reviews created by different users do not show an edit button.
+    -   [ ] When clicked, the edit button should reveal a pop-up form pre-populated with review info with a "Cancel" and "Submit" button
+    -   [ ] The user should be able to click outside of the form to close the form, without submitting any inputted data.
+    -   [ ] Upon submission, if invalid data is submitted, errors should be displayed for user.
+    -   [ ] Upon submission, if valid data is submitted, form should close and review should be updated with new data without reloading the page.
+
+## Delete Reviews
+
+-   As a logged in user, I can delete my own ratings/reviews...
+
+    -   so that I can remove my own content if I decide I'd like to
+
+-   Acceptance Criteria:
+
+    -   [ ] Each review should have a delete button at the bottom of the review, if they created the review.
+    -   [ ] Reviews created by different users do not show a delete button.
+    -   [ ] After clicking delete, a pop-up form with "Cancel" and "Delete" buttons.
+    -   [ ] After clicking the "Cancel" button, or outside of the pop-up form, the form closes, and the review is still in place.
+    -   [ ] After clicking the "Delete" button, the form closes, and the review deleted from the page without refreshing.
 
