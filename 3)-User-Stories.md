@@ -129,77 +129,7 @@
 -   Acceptance Criteria:
     -   [ ] Sign up and Login forms have been styled appropriately.
 
-
-
-# 2) Songs
-
-## Add Songs
-
-# 3) Reviews
-
-## Read Reviews
-
--   As a user (logged in or logged out) on a hike page I can see all of the reviews (both verbal content and a rating) for a specific hike...
-
-    -   so I can make informed decision whether I want to take a specific hike
-
--   Acceptance Criteria:
-    -   On a specific hike's profile page, under the hike's main descriptive information:
-        -   [ ] There is a visual and numerical representation of the average rating for the hike
-        -   [ ] Under that, there is a list of reviews, if any exist
-        -   [ ] Each review consists of an individual user's rating (1-5) and optional comment text and the date hiked.
-        -   [ ] The reviews are listed in order from most recently created.
-        -   [ ] The list of reviews, if any, should be easy to read and tell apart from one another, listing a maximum of ten reviews per page.
-
-## Create Reviews
-
--   As a logged in user I can evaluate a chosen hike using rating and I can leave a review for this hike...
-    -   so that I can contribute to the site and share my hike knowledge with other users
--   As a logged in user I can rate the hike with only numerical rating without leaving a text review...
-
-    -   because sometimes I'm exhausted after a good hike so I can't type a lot
-
--   Acceptance Criteria:
-    -   [ ] On a specific hike page, there should be a button located before all Reviews that says 'Write a Review'
-    -   [ ] When I click this button, a form pops up for creating a new review.
-    -   [ ] In the form:
-        -   [ ] There should be a star selector to assign the users rating for that trail. The user must select a rating of 1-5.
-        -   [ ] There should be a textarea field for optional comment to append to the review.
-        -   [ ] There should be a "Cancel" button to close out the Write Review form.
-        -   [ ] The user should be able to click outside of the form to close the form, without submitting any inputted data.
-        -   [ ] The form should clearly indicate what information is necessary.
-        -   [ ] If the form is submitted with invalid data, the form should be rendered again with any error messages displayed and fields pre-populated with any data that was submitted.
-        -   [ ] If the form is submitted with valid data, the form disappears, and the hike page now shows the user's rating/review added, without refreshing the page.
-
-## Update Reviews
-
--   As a logged in user, I can edit my reviews I made...
-
-    -   so that I can make changes to my reviews as desired
-
--   Acceptance Criteria:
-    -   [ ] There should be a button under all reviews I created to edit that review
-    -   [ ] Reviews created by different users do not show an edit button.
-    -   [ ] When clicked, the edit button should reveal a pop-up form pre-populated with review info with a "Cancel" and "Submit" button
-    -   [ ] The user should be able to click outside of the form to close the form, without submitting any inputted data.
-    -   [ ] Upon submission, if invalid data is submitted, errors should be displayed for user.
-    -   [ ] Upon submission, if valid data is submitted, form should close and review should be updated with new data without reloading the page.
-
-## Delete Reviews
-
--   As a logged in user, I can delete my own ratings/reviews...
-
-    -   so that I can remove my own content if I decide I'd like to
-
--   Acceptance Criteria:
-
-    -   [ ] Each review should have a delete button at the bottom of the review, if they created the review.
-    -   [ ] Reviews created by different users do not show a delete button.
-    -   [ ] After clicking delete, a pop-up form with "Cancel" and "Delete" buttons.
-    -   [ ] After clicking the "Cancel" button, or outside of the pop-up form, the form closes, and the review is still in place.
-    -   [ ] After clicking the "Delete" button, the form closes, and the review deleted from the page without refreshing.
-
-# 3) Artist Page
+# 2) Artist Page
 
 ## Read Artist Profile
 
@@ -219,8 +149,74 @@
     -   [ ] As a logged in artist, I can click an 'edit profile' button
     -   [ ] The 'edit profile' button will display a form/modal where I can update profile details (name, location, image, bio)
 
+# 3) Albums
 
-# 4. Music Player
+## Read Albums
+
+- As a User (logged in or logged out) on an album page I can view and play all of the songs for a specific album...
+
+  - fan: so I can make informed decision whether I want to purchase the album or support the artist
+  - artist: so I can see how my album page will look and sound to other users
+
+- Acceptance Criteria:
+  - On an album page, which is situated in the artist's page main inner container:
+    - [ ] There is an album title and the artist's name, to the right is the album artwork
+    - [ ] Below that is a music track player
+    - [ ] Under that, there is a list of tracks on the album
+    - [ ] Each track has a play button that will update the song player
+    - [ ] The tracks are listed in album order decided by the artist
+
+## Create Albums
+
+- As a logged in Artist I can create a new album
+
+  - so that I can host my new music on the website for Fans to explore
+
+- Acceptance Criteria:
+  - [ ] On my artist page, there should be a button at the top before all the Albums that says 'Create a New Album'
+  - [ ] When I click this button, a form pops up for creating a new album.
+  - [ ] In the form:
+    - [ ] There should be a Title and description field
+    - [ ] There should be a "Cancel" button to close out the Create New Album form
+    - [ ] The Artist should be able to click outside of the form to close the form, without submitting any inputted data, this should reset the form
+    - [ ] The form should clearly indicate what information is necessary.
+    - [ ] If the form is submitted with invalid data, the form should be rendered again with any error messages displayed and fields pre-populated with any data that was submitted.
+    - [ ] If the form is submitted with valid data, the form disappears, and the Artist is redirected to the newly created Album page without refreshing
+
+## Update Albums
+
+- As a logged in Artist, I can edit an Album I created...
+
+  - so that I can make changes to my Albums as desired
+
+- Acceptance Criteria:
+  - On an album page I created, which is situated in my artist's page main inner container:
+    - [ ] There should be a button to edit that album's title and description
+      - [ ] When clicked, the edit button should reveal a pop-up form pre-populated with album info with a "Cancel" and "Submit" button
+      - [ ] The user should be able to click outside of the form to close the form, without submitting any inputted data.
+      - [ ] Upon submission, if invalid data is submitted, errors should be displayed for user.
+      - [ ] Upon submission, if valid data is submitted, form should close and album should be updated with new data without reloading the page.
+  - [ ] Albums created by different Artists do not allow unauthorized Users to edit albums or add songs
+
+## Delete Albums
+
+- As a logged in user, I can delete my own Album...
+
+  - so that I can remove my own content if I decide I'd like to
+
+- Acceptance Criteria:
+  - On an album page I created, which is situated in my artist's page main inner container:
+    - [ ] Each album should have a delete button at the bottom of the album, if they created the album.
+      - [ ] Albums created by different Artists do not show a delete button
+    - [ ] After clicking delete, a pop-up form with "Cancel" and "Delete" buttons.
+    - [ ] After clicking the "Cancel" button, the form closes, and the album is still in place.
+    - [ ] After clicking the "Delete" button, the form closes, and the album is deleted, the Artist is redirected to their artist page
+  - [ ] Albums created by different Artists do not allow unauthorized Users to delete it
+
+
+
+
+# 3) Music Player
 
 -   As a user, I want to be able to select a song and have it play in the provided song player...
     -   so that I can listen to a song on a album
@@ -233,7 +229,7 @@
     -   [ ] The song player should display the name of the song as well as basic information about the song.
     -   [ ] If no song is playing, the player should still be visible, just empty.
 
-# 5. Songs
+# 4) Songs
 
 * As a artist I can add songs to existing album
   so I can have more fans for my artist page
