@@ -163,7 +163,7 @@
   - [ ] On my artist page, there should be a button at the top before all the Albums that says 'Create a New Album'
   - [ ] When I click this button, a form pops up for creating a new album.
   - [ ] In the form:
-    - [ ] There should be a Title and description field
+    - [ ] There should be a Title, Description and imageUrl field
     - [ ] There should be a "Cancel" button to close out the Create New Album form
     - [ ] The Artist should be able to click outside of the form to close the form, without submitting any inputted data, this should reset the form
     - [ ] The form should clearly indicate what information is necessary.
