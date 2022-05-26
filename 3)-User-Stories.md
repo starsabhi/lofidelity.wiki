@@ -275,11 +275,11 @@
 - Acceptance Criteria:
 
   - [ ] On a artist page, there should be a button for updating song that has label "Update song"
-  - [ ] When I click on "Add song" button, a form pops for adding a new song
+  - [ ] When I click on "edit song" button, a form pops for updating a song
   - [ ] In the form:
     - [ ] There should be input for name for updating
     - [ ] There should be input field for link for updating song link
-    - [ ] There should be "Cancel" button to close out the Add song form
+    - [ ] There should be "Cancel" button to close out the edit song form, clicking outside the form also closes the form
     - [ ] There should be 'Submit' button to submit form to Update song on artist page
 
 ## Delete Songs
