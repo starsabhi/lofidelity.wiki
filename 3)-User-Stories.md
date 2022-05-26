@@ -284,7 +284,7 @@
 
 ## Delete Songs
 - As a artist I can Delete my song...
-  -so i can control what content is available on a album page
+  - so I can control what content is available on a album page
 
 - Acceptance Criteria:
   - [ ] On a artist page, there should be a button for deleting song that has label "Delete song"
