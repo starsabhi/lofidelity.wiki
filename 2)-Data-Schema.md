@@ -1,24 +1,26 @@
-xxxx
+
+![Screen Shot 2022-05-26 at 10 43 10 AM](https://user-images.githubusercontent.com/8154112/170545288-2d1c559e-7e18-4227-a86a-11ffdc90424f.png)
+
 
 
 
 ```
 table Users {
   id serial [pk]
-  username varcharacter [255, not null, unique]
-  email varcharacter [255, not null, unique]
-  hashedPassword varcharacter [255, not null]
-  userType varcharacter [255, not null]
+  username varcharacter [not null, unique]
+  email varcharacter [not null, unique]
+  hashedPassword varcharacter [not null]
+  userType varcharacter [not null]
 }
 
 table Artists {
   id serial [pk]
   userId integer [not null]
-  name varcharacter [255, not null, unique]
-  genre varcharacter [255, not null, unique] 
-  location varcharacter [255, not null]
+  name varcharacter [not null, unique]
+  genre varcharacter [not null, unique] 
+  location varcharacter [not null]
   description text
-  imageUrl varcharacter [255, not null]
+  imageUrl varcharacter [not null]
 }
 
 Ref: "Artists"."userId" < "Users"."id"
@@ -26,10 +28,10 @@ Ref: "Artists"."userId" < "Users"."id"
 table Albums {
   id serial [pk]
   artistId integer [not null]
-  title varcharacter [255, not null]
+  title varcharacter [not null]
   description text
-  imageUrl varcharacter [255, not null]
-  type varcharacter [255, not null]
+  imageUrl varcharacter [not null]
+  type varcharacter [not null]
 }
 
 Ref: "Albums"."artistId" < "Artists"."id"
@@ -37,14 +39,14 @@ Ref: "Albums"."artistId" < "Artists"."id"
 table Songs {
   id serial [pk]
   albumId integer [not null]
-  title varcharacter [255, not null]
+  title varcharacter [not null]
 }
 
 Ref: "Songs"."albumId" < "Albums"."id"
 
 table Tags {
   id serial [pk]
-  name varcharacter [255, not null]
+  name varcharacter [not null]
 }
 
 table JoinAlbumsTags {
