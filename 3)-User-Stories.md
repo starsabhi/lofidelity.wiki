@@ -175,11 +175,11 @@
 
 - As a User (logged in or logged out) on an album page I can view and play all of the songs for a specific album...
 
-  - fan: so I can make informed decision whether I want to purchase the album or support the artist
-  - artist: so I can see how my album page will look and sound to other users
+  - Fan: so I can make informed decision whether I want to purchase the album or support the artist
+  - Artist: so I can see how my album page will look and sound to other users
 
 - Acceptance Criteria:
-  - On an album page, which is situated in the artist's page main inner container:
+  - On an Album page, which is situated in the Artist's page main inner container:
     - [ ] There is an album title and the artist's name, to the right is the album artwork
     - [ ] Below that is a music track player
     - [ ] Under that, there is a list of tracks on the album
