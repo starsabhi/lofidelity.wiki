@@ -4,6 +4,10 @@
 
 https://dbdiagram.io/
 
+Note all tables have:
+createdAt
+updatedAt
+
 ```
 table Users {
   id serial [pk]
