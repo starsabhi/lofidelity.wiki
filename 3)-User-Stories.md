@@ -45,9 +45,10 @@
 
 ### Sign Up Functionality
 
--   As a User, I want to create an account...
-    -   So I can seamlessly access the site's functionality.
-    -   Added: So that I can create collections of hikes, write reviews/comments on hikes. 
+-   As a User, I want to be able to create an Artist or Fan account...
+    - Artist: So that I can create an artist page, albums, and host my content for fans to view 
+    - Fan:   So I can view/explore, purchase or follow Artist content
+
 
 -   Acceptance Criteria:
     -   [ ] A link/button appears in the navigation for Sign Up (only when not already logged in)
