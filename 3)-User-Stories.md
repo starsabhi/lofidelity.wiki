@@ -155,7 +155,7 @@
 
 ## Create Albums
 
-- As a logged in Artist I can create a new album
+- As a logged in Artist I can create a new album...
 
   - so that I can host my new music on the website for Fans to explore
 
