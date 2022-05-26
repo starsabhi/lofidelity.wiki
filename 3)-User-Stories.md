@@ -249,14 +249,14 @@
   - [ ] On a artist page, there should be a button for adding song that has label "Add song"
   - [ ] When I click on "Add song" button, a form pops for adding a new song
   - [ ] In the form:
-    - [ ]name, link, track number, drag drop list
+    - [ ] There are the following fields: name, link, track number, drag drop list
     - [ ] There should be input for name
     - [ ] There should be input field for link for song
     - [ ] There should be "Cancel" button to close out the Add song form
     - [ ] There should be 'Submit' button to submit form to Add song on artist page
 
 ## Read Songs
-- As a User I can play a song on an album page
+- As a User I can play a song on an album page...
   - Artist: so I can see how my music will sound to fans as well as checkout other artists music
   - Fan: so I can checkout an artist's music and decide whether I want to purchase it
 
@@ -269,7 +269,7 @@
 
 
 ## Update Songs
-- As an artist I can update the details of a song I own 
+- As an artist I can update the details of a song I own...
   - so I can validate my song details
 
 - Acceptance Criteria:
@@ -283,7 +283,7 @@
     - [ ] There should be 'Submit' button to submit form to Update song on artist page
 
 ## Delete Songs
-- As a artist I can Delete my song
+- As a artist I can Delete my song...
   -so i can control what content is available on a album page
 
 - Acceptance Criteria:
