@@ -15,7 +15,6 @@
     -   so that I can easily identify your application in a list of tabs.
 -   Acceptance Criteria:
     -   [ ] Favicon has been updated from the default icon provided by the project starter.
-    -   https://favicon.io/emoji-favicons/national-park/
 
 ### Added: Navigation Bar 
 
@@ -67,7 +66,7 @@
 
 -   As a [pre-register] User, I want to login with my previously created account ..
     -   So that I can seamlessly access the site's functionality.
-    -   Added: So that I can create collections of hikes, write reviews/comments on hikes. 
+
 -   Acceptance Criteria:
     -   [ ] A link/button appears in the navigation for Log In (only when not already logged in)
     -   [ ] When clicking the link/button the user is redirected to a login form [on a new page].
@@ -120,7 +119,7 @@
     -   [ ] The user is redirected as if they successfully completed the Log In form.
     -   [ ] Added: When logged in as a Demo user, the signup and login buttons should be replaced with the username and a logout button
     -   [ ] Added: As a demo user, I should have access to the same functionality and views as any other user logged into the site
-        -   [ ] Added: Specifically, I should have access to seeded demo collections and be able to edit seeded demo reviews
+        -   [ ] Added: Specifically, I should have access to seeded demo artist page and be able to edit seeded demo albums
 
 ### Auth Styling Complete
 
