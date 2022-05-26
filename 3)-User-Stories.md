@@ -204,7 +204,7 @@
 
 ## Delete Albums
 
-- As a logged in user, I can delete my own Album...
+- As a logged in Artist, I can delete my own Album...
 
   - so that I can remove my own content if I decide I'd like to
 
@@ -224,11 +224,12 @@
 
 ## Play Song
 
--   As a user, I want to be able to select a song and have it play in the provided song player...
+-   As a User, I want to be able to select a song and have it play in the provided song player...
 
     -   so that I can listen to a song on a album
     
--   As a user, if I select another song while a song is currently playing in the song player, I want the old song to stop, and the new song to begin playing.
+-   As a user, if I select another song while a song is currently playing in the song player, I want the old song to stop, and the new song to begin playing...
+
     -   so that I can easily switch between songs I want to listen to
 
 -   Acceptance Criteria:
@@ -240,8 +241,8 @@
 
 ## Create Songs
 
-- As a artist I can upload a song and add it to an existing album
-  - so I can control what content my fans see on my artist page
+- As an Artist I can upload a song and add it to an existing album...
+  - so I can add content for my fans to enjoy on my artist page
 
 - Acceptance Criteria:
 
