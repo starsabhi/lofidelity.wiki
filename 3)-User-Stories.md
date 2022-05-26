@@ -241,14 +241,14 @@
 
 - Acceptance Criteria:
 
-- [ ] On a artist page, there should be a button for adding song that has label "Add song"
-- [ ] When I click on "Add song" button, a form pops for adding a new song
-- [ ] In the form:
-  - [ ]name, link, track number, drag drop list
-  - [ ] There should be input for name
-  - [ ] There should be input field for link for song
-  - [ ] There should be "Cancel" button to close out the Add song form
-  - [ ] There should be 'Submit' button to submit form to Add song on artist page
+  - [ ] On a artist page, there should be a button for adding song that has label "Add song"
+  - [ ] When I click on "Add song" button, a form pops for adding a new song
+  - [ ] In the form:
+    - [ ]name, link, track number, drag drop list
+    - [ ] There should be input for name
+    - [ ] There should be input field for link for song
+    - [ ] There should be "Cancel" button to close out the Add song form
+    - [ ] There should be 'Submit' button to submit form to Add song on artist page
 
 ## Read Songs
 - As a User I can play a song on an album page
