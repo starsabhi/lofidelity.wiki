@@ -233,3 +233,52 @@
     -   [ ] The song player should display the name of the song as well as basic information about the song.
     -   [ ] If no song is playing, the player should still be visible, just empty.
 
+# 5. Songs
+
+* As a artist I can add songs to existing album
+  so I can have more fans for my artist page
+
+Acceptance Criteria:
+
+- [ ] On a artist page, there should be a button for adding song that has label "Add song"
+- [ ] When I click on "Add song" button, a form pops for adding a new song
+- [ ] In the form:
+  - [ ]name, link, track number, drag drop list
+  - [ ] There should be input for name
+  - [ ] There should be input field for link for song
+  - [ ] There should be "Cancel" button to close out the Add song form
+  - [ ] There should be 'Submit' button to submit form to Add song on artist page
+
+* As a artist I can update my songs detail
+  so I can validate my song details
+
+  Acceptance Criteria:
+
+- [ ] On a artist page, there should be a button for updating song that has label "Update song"
+- [ ] When I click on "Add song" button, a form pops for adding a new song
+- [ ] In the form:
+  - [ ] There should be input for name for updating
+  - [ ] There should be input field for link for updating song link
+  - [ ] There should be "Cancel" button to close out the Add song form
+  - [ ] There should be 'Submit' button to submit form to Update song on artist page
+
+* As a artist I can Delete my song
+
+  Acceptance Criteria:
+
+- [ ] On a artist page, there should be a button for deleting song that has label "Delete song"
+- [ ] When I click on "Delete song" button, a form pops for deleting that song
+- [ ] In the form:
+  - [ ] There should be warning about "permanently deleting song"
+  - [ ] There should be "Cancel" button to close out the Delete song form
+  - [ ] There should be 'Delete' button to Delete song from Album
+
+* As a User I can play song on album page
+  so I can enjoy music while I am on artist album page
+
+  Acceptance Criteria:
+
+- [ ] On a artist page, there should be a music player which will have many buttons
+- [ ] When I click on play button that particular song will be play
+- [ ] When I click on pause button that song will stop
+- [ ] When I click on next button that will play next song
