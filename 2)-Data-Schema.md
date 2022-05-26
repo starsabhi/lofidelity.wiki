@@ -21,6 +21,8 @@ table Artists {
   imageUrl varcharacter [255, not null]
 }
 
+Ref: "Artists"."userId" < "Users"."id"
+
 table Albums {
   id serial [pk]
   artistId integer [not null]
@@ -30,11 +32,15 @@ table Albums {
   type varcharacter [255, not null]
 }
 
+Ref: "Albums"."artistId" < "Artists"."id"
+
 table Songs {
   id serial [pk]
-  title varcharacter [255, not null]
   albumId integer [not null]
+  title varcharacter [255, not null]
 }
+
+Ref: "Songs"."albumId" < "Albums"."id"
 
 table Tags {
   id serial [pk]
