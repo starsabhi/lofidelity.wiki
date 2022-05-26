@@ -151,21 +151,6 @@
 
 # 3) Albums
 
-## Read Albums
-
-- As a User (logged in or logged out) on an album page I can view and play all of the songs for a specific album...
-
-  - fan: so I can make informed decision whether I want to purchase the album or support the artist
-  - artist: so I can see how my album page will look and sound to other users
-
-- Acceptance Criteria:
-  - On an album page, which is situated in the artist's page main inner container:
-    - [ ] There is an album title and the artist's name, to the right is the album artwork
-    - [ ] Below that is a music track player
-    - [ ] Under that, there is a list of tracks on the album
-    - [ ] Each track has a play button that will update the song player
-    - [ ] The tracks are listed in album order decided by the artist
-
 ## Create Albums
 
 - As a logged in Artist I can create a new album
@@ -182,6 +167,23 @@
     - [ ] The form should clearly indicate what information is necessary.
     - [ ] If the form is submitted with invalid data, the form should be rendered again with any error messages displayed and fields pre-populated with any data that was submitted.
     - [ ] If the form is submitted with valid data, the form disappears, and the Artist is redirected to the newly created Album page without refreshing
+
+
+## Read Albums
+
+- As a User (logged in or logged out) on an album page I can view and play all of the songs for a specific album...
+
+  - fan: so I can make informed decision whether I want to purchase the album or support the artist
+  - artist: so I can see how my album page will look and sound to other users
+
+- Acceptance Criteria:
+  - On an album page, which is situated in the artist's page main inner container:
+    - [ ] There is an album title and the artist's name, to the right is the album artwork
+    - [ ] Below that is a music track player
+    - [ ] Under that, there is a list of tracks on the album
+    - [ ] Each track has a play button that will update the song player
+    - [ ] The tracks are listed in album order decided by the artist
+
 
 ## Update Albums
 
