@@ -40,6 +40,8 @@ table Songs {
   id serial [pk]
   albumId integer [not null]
   title varcharacter [not null]
+  trackNumber integer [not null]
+
 }
 
 Ref: "Songs"."albumId" < "Albums"."id"
