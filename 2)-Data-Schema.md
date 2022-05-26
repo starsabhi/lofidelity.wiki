@@ -1,8 +1,7 @@
+![Screen Shot 2022-05-26 at 3 31 09 PM](https://user-images.githubusercontent.com/8154112/170590237-53c1e95e-7e96-4f0b-95cd-3c96a9df6f70.png)
 
-![Screen Shot 2022-05-26 at 10 43 10 AM](https://user-images.githubusercontent.com/8154112/170545288-2d1c559e-7e18-4227-a86a-11ffdc90424f.png)
 
-
-https://dbdiagram.io/
+https://dbdiagram.io/d/628fbb3df040f104c1a3f9e8
 
 Note all tables have:
 createdAt
