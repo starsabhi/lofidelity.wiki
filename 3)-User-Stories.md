@@ -133,16 +133,18 @@
 
 ## Read Artist Profile
 
--   As a user (logged in or logged out) I can navigate to an artists page to view their profile and discography. 
--   From an artist page, I can select an album to view its details and play songs.
+-   As a user (logged in or logged out) I can navigate to an artists page to view their profile and discography... 
+    - Fan: so I can learn more about an artist, select an album to view its details and play songs
+    - Artist: so I can review/listen to content that I have published
 
 -   Acceptance Criteria:
-    -   An artist's profile details are displayed on their artist page, and on albums by that artist.
+    -   An Artist's profile details are displayed on their artist page, and on albums by that artist.
         -   [ ] There is an artist name, location, image and optional bio displayed as a sidebar that shows on artist and associated album pages
 
 ## Create/Update Artist Page
 
--   As a logged in artist I can add and change my artist details to curate my digital brand/image.
+-   As a logged in Artist I can add and change my Artist details to curate my digital brand/image...
+    - so I can maintain control of and update my content
 
 -   Acceptance Criteria:
     -   [ ] When signing up as an artist, I must provide required information to a form/modal (Artist name, location, image)
