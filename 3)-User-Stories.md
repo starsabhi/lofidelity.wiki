@@ -220,6 +220,8 @@
 
 # 3) Song Player
 
+## Play Song
+
 -   As a user, I want to be able to select a song and have it play in the provided song player...
 
     -   so that I can listen to a song on a album
