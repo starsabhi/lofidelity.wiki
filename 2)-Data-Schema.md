@@ -31,10 +31,15 @@ table Albums {
   title varcharacter [not null]
   description text
   imageUrl varcharacter [not null]
-  type varcharacter [not null]
+  albumTypeId varcharacter [not null]
 }
 
 Ref: "Albums"."artistId" < "Artists"."id"
+
+table AlbumTypes {
+  id serial [pk]
+  type varcharacter [not null]
+}
 
 table Songs {
   id serial [pk]
