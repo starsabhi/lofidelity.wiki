@@ -1,2 +1,1 @@
-
-Inspired by Bandcamp 
+Welcome to lofidelity!!
