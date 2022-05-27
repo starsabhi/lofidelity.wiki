@@ -1,5 +1,4 @@
-![Screen Shot 2022-05-26 at 3 31 09 PM](https://user-images.githubusercontent.com/8154112/170590237-53c1e95e-7e96-4f0b-95cd-3c96a9df6f70.png)
-
+![Screen Shot 2022-05-26 at 5 35 19 PM](https://user-images.githubusercontent.com/8154112/170605659-6e873470-1eda-494e-ba1c-7f231727387c.png)
 
 https://dbdiagram.io/d/628fbb3df040f104c1a3f9e8
 
@@ -29,8 +28,8 @@ table Artists {
   profileImageUrl varcharacter [not null]
 }
 
-Ref: "Artists"."userId" < "Users"."id"
-Ref: "Artists"."genreId" < "Genres"."id"
+Ref: "Artists"."userId" - "Users"."id"
+Ref: "Artists"."genreId" > "Genres"."id"
 
 table Genres {
   id serial [pk]
@@ -47,7 +46,8 @@ table Albums {
   price float [null]
 }
 
-Ref: "Albums"."artistId" < "Artists"."id"
+Ref: "Albums"."artistId" > "Artists"."id"
+
 
 table Songs {
   id serial [pk]
@@ -57,22 +57,30 @@ table Songs {
   audioUrl varcharacter [not null]
 }
 
-Ref: "Songs"."albumId" < "Albums"."id"
+Ref: "Songs"."albumId" > "Albums"."id"
 
 table Tags {
   id serial [pk]
   name varcharacter [not null]
 }
 
-table JoinTaggings {
+table JoinArtistsTags {
   id serial [pk]
-  albumId integer [null]
+  artistId integer [not null]
   tagId integer [not null]
-  artistId integer [null]
+  
 }
 
-Ref: "Albums"."id" < "JoinTaggings"."albumId"
-Ref: "Artists"."id" < "JoinTaggings"."artistId"
-Ref: "Tags"."id" < "JoinTaggings"."tagId"
+table JoinAlbumsTags {
+  id serial [pk]
+  albumId integer [not null]
+  tagId integer [not null]
+}
+
+Ref: "Artists"."id" < "JoinArtistsTags"."artistId"
+Ref: "Tags"."id" < "JoinArtistsTags"."tagId"
+
+Ref: "Albums"."id" < "JoinAlbumsTags"."albumId"
+Ref: "Tags"."id" < "JoinAlbumsTags"."tagId"
 
 ```
