@@ -1,4 +1,4 @@
-# Main Features:
+# Features:
 
 ## 1. User: new account creation, log in/out, guest/demo login
 * Users can sign up as a fan or an artist, log in, and log out
